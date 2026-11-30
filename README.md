@@ -90,6 +90,9 @@ Useful entry points:
   Pokémon VGC with reinforcement learning, behavior cloning, LLM, and heuristic agents.
 - [Laplace](https://github.com/influxtion/Laplace-Pokemon-Showdown-AI) is a
   Generation 9 Random Battle bot using Monte Carlo tree search and a trained value network.
+- [Game Autoresearch Bench](https://gameautoresearch.github.io/) evaluates how
+  well AI agents train game-playing bots under a fixed compute budget, including
+  a Pokémon Showdown task.
 
 ## Development version
 
