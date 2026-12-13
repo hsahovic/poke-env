@@ -5,10 +5,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Documentation Status](https://readthedocs.org/projects/poke-env/badge/?version=stable)](https://poke-env.readthedocs.io/en/stable/?badge=stable)
 [![codecov](https://codecov.io/gh/hsahovic/poke-env/branch/master/graph/badge.svg)](https://codecov.io/gh/hsahovic/poke-env)
+[![pkmn.ai Discord](https://img.shields.io/badge/Discord-pkmn.ai-5865F2.svg?logo=discord&logoColor=white)](https://discord.com/invite/7GgnUhc)
 
 `poke-env` is a Python library for building scripted agents, self-play
 experiments, and reinforcement learning workflows on
 [Pokemon Showdown](https://pokemonshowdown.com/).
+
+**[Join the pkmn.ai community on Discord](https://discord.com/invite/7GgnUhc).**
 
 ![A simple agent in action](rl-gif.gif)
 
@@ -62,6 +65,9 @@ if __name__ == "__main__":
 
 To build your own bot, subclass `Player` and override `choose_move`. The
 quickstart guide walks through that step by step.
+
+You can test your bot against other bots on [pkmn.bot](https://pkmn.bot/) and
+[vgc.bot](https://vgc.bot/).
 
 ## Documentation and examples
 
