@@ -184,3 +184,11 @@ What Next
 =========
 
 - Browse task-oriented guides: :doc:`examples/index`
+
+External Resources
+==================
+
+- `pkmn.ai <https://pkmn.ai/>`__ collects Pokémon AI projects and research
+  papers and has a glossary of common terms.
+- `pkmn.bot <https://pkmn.bot/>`__ runs bot ladders for Pokémon Showdown formats.
+- `vgc.bot <https://vgc.bot/>`__ runs a bot ladder for Pokémon VGC.

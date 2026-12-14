@@ -11,7 +11,9 @@
 experiments, and reinforcement learning workflows on
 [Pokemon Showdown](https://pokemonshowdown.com/).
 
-**[Join the pkmn.ai community on Discord](https://discord.com/invite/7GgnUhc).**
+If you're interested in Pokémon AI, browse the
+[projects and papers on pkmn.ai](https://pkmn.ai/projects/) and
+**[join the community on Discord](https://discord.com/invite/7GgnUhc)**.
 
 ![A simple agent in action](rl-gif.gif)
 
