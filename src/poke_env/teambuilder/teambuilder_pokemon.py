@@ -101,7 +101,9 @@ class TeambuilderPokemon:
     def packed_endstring(self) -> str:
         f_str = f",{self.hiddenpowertype or ''},"
 
-        if self.gmax:
+        if self.gmax and self.tera_type:
+            return f_str + f",G,,{self.tera_type}"
+        elif self.gmax:
             return f_str + ",G"
         elif self.tera_type:
             return f_str + f",,,{self.tera_type}"
@@ -170,19 +172,21 @@ class TeambuilderPokemon:
         happiness = None
 
         if endstring:
+            # Fixed positions: happiness, hiddenpowertype, pokeball, gmax,
+            # dynamax level, tera_type (pokeball/dynamax level are ignored).
             split_endstring = endstring.split(",")
 
             if split_endstring[0]:
                 happiness = int(split_endstring[0])
 
-            if len(split_endstring) == 1:
-                pass
-            elif split_endstring[-1] == "G":
+            if len(split_endstring) > 1 and split_endstring[1]:
+                hiddenpowertype = split_endstring[1]
+
+            if len(split_endstring) > 3 and split_endstring[3] == "G":
                 gmax = True
-            elif split_endstring[-1] != "":
-                tera_type = split_endstring[-1]
-            elif len(split_endstring) >= 3:
-                hiddenpowertype = split_endstring[-2]
+
+            if len(split_endstring) > 5 and split_endstring[5]:
+                tera_type = split_endstring[5]
 
         nickname = raw_nickname or None
         species = raw_species or None
