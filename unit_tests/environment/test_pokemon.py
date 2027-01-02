@@ -870,3 +870,10 @@ def test_transform_revelations_do_not_become_base_ability():
     assert mon.ability == "roughskin"
     mon.switch_out({})
     assert mon.ability is None
+
+
+def test_pokemon_from_teambuilder_skips_unknown_gen_move():
+    tb = TeambuilderPokemon(species="skarmory", moves=["spikes", "stealthrock"])
+    mon = Pokemon(gen=3, teambuilder=tb)
+    assert "spikes" in mon.moves
+    assert "stealthrock" not in mon.moves

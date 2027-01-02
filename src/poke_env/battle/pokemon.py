@@ -791,7 +791,10 @@ class Pokemon:
         for move_str in tb.moves:
             move_id = to_id_str(move_str)
             move_id = load_move_aliases().get(move_id, move_id)
-            move = Move(Move.retrieve_id(move_id), gen=self.gen)
+            retrieved_id = Move.retrieve_id(move_id)
+            if not Move.should_be_stored(retrieved_id, self.gen):
+                continue
+            move = Move(retrieved_id, gen=self.gen)
             self._moves[move.id] = move
 
         self._nature = tb.nature
